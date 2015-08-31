@@ -10,12 +10,12 @@
 * literal
 * variable
 * shorten a code
-
+***
 * Fix/Add/Remove for ahoaho
 * Replace aho with new one
 * Remove unnecessary codes
 * Get rid of ahoaho
-
+***
 * Remove redundant comments
 * Remove unused import
 * Fix indent
@@ -23,3 +23,4 @@
 * Quick fix for ahoaho
 * Initial commit for ahoaho
 * Fix typo
+
