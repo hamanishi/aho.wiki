@@ -24,3 +24,4 @@ shorten a code
  Quick fix for ahoaho
  Initial commit for ahoaho
  Fix typo
+```
