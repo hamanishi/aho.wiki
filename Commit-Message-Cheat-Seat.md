@@ -1,4 +1,5 @@
 ```
+---------------------------------------
 undesirable 
 avoid
 
@@ -10,6 +11,7 @@ flag
 argument
 literal
 variable
+
 shorten a code
 ---------------------------------------
 Fix/Add/Remove for ahoaho
